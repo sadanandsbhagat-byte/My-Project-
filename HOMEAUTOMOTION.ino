@@ -1,7 +1,7 @@
 #include <ESP8266WiFi.h>
 
-const char* ssid = "ABC";
-const char* password = "123456789";
+const char* ssid = "ABC";  // YOUR MOBILE HOTSPOT NAME
+const char* password = "123456789";  // YOUR MOBILE HOTSPOT PASSWORD
 
 const int ledPin = D1;
 WiFiServer server(80);
