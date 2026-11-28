@@ -1,5 +1,3 @@
-// Ultrasonic Sensor
-
 const int trigPin = D5;
 const int echoPin = D6;
 
