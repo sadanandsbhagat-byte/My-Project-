@@ -1,7 +1,7 @@
 #include <ESP8266WiFi.h>
 
-const char* ssid = "2G";
-const char* password = "Bhagat57";
+const char* ssid = "ABCD";
+const char* password = "123456789";
 
 const int ledPin = D1;
 WiFiServer server(80);
