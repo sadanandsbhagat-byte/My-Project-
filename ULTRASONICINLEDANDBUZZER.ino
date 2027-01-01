@@ -1,7 +1,7 @@
 int trigPin = 9;
 int echoPin = 10;
-int ledPin = 13;
-int buzzerPin = 8;
+int LedPin = 13;
+int BuzzerPin = 8;
 
 long duration;
 int distance;
@@ -11,8 +11,8 @@ void setup() {
   pinMode(trigPin, OUTPUT);
   pinMode(echoPin, INPUT);
 
-  pinMode(ledPin, OUTPUT);
-  pinMode(buzzerPin, OUTPUT);
+  pinMode(LedPin, OUTPUT);
+  pinMode(BuzzerPin, OUTPUT);
 
   Serial.begin(9600);
 
@@ -35,8 +35,8 @@ void loop() {
 
   if (distance <= 10 && distance > 0) {
 
-    digitalWrite(ledPin, HIGH);
-    digitalWrite(buzzerPin, HIGH);
+    digitalWrite(LedPin, HIGH);
+    digitalWrite(BuzzerPin, HIGH);
 
     Serial.println("Obstacle Detected!");
 
@@ -44,8 +44,8 @@ void loop() {
 
   else {
 
-    digitalWrite(ledPin, LOW);
-    digitalWrite(buzzerPin, LOW);
+    digitalWrite(LedPin, LOW);
+    digitalWrite(BuzzerPin, LOW);
 
     Serial.println("No Obstacle!");
 
